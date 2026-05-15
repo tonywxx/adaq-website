@@ -127,6 +127,7 @@ dist
 
 # pnpm
 .pnpm-store
+pnpm-debug.log*
 
 # yarn v3
 .pnp.*
