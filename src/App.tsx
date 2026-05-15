@@ -11,6 +11,7 @@ import {
 	Terminal,
 	Zap,
 } from "lucide-react";
+import TickerTicker from "./components/TickerTicker";
 
 export default function App() {
 	return (
@@ -51,8 +52,10 @@ export default function App() {
 				</div>
 			</nav>
 
+			<TickerTicker />
+
 			{/* Hero Section */}
-			<section className="relative pt-32 pb-20 lg:pt-48 lg:pb-32 px-6">
+			<section className="relative pt-0 pb-20 lg:pt-0 lg:pb-32 px-6">
 				{/* Background glow */}
 				<div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-cyan-500/20 blur-[120px] rounded-full pointer-events-none" />
 				<div className="absolute top-1/2 left-1/2 translate-x-1/4 -translate-y-1/4 w-[500px] h-[500px] bg-indigo-600/20 blur-[120px] rounded-full pointer-events-none" />
@@ -68,7 +71,7 @@ export default function App() {
 								<span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
 								<span className="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
 							</span>
-							v2.0 Desktop App Now Available
+							v1.0 Desktop App is coming soon
 						</div>
 						<h1 className="text-5xl lg:text-7xl font-bold tracking-tighter leading-[1.1] mb-6">
 							Automate Your <br />

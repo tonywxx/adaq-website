@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rtk read *)",
+      "WebFetch(domain:binance.com)",
+      "Bash(rtk ls *)",
+      "Bash(pnpm dev *)",
+      "Bash(rtk curl *)",
+      "WebFetch(domain:localhost)",
+      "Bash(pkill -f \"pnpm dev\")"
+    ]
+  }
+}
