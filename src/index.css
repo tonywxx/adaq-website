@@ -1,65 +1,102 @@
 @import "tailwindcss";
 
 @layer base {
-  :root {
-    --background: 230 25% 4%;
-    --foreground: 210 40% 98%;
-    --primary: 180 100% 50%;
-    --primary-foreground: 230 25% 4%;
-    --muted: 230 20% 15%;
-    --muted-foreground: 215 20% 65%;
-  }
+	:root {
+		--background: 230 25% 4%;
+		--foreground: 210 40% 98%;
+		--primary: 180 100% 50%;
+		--primary-foreground: 230 25% 4%;
+		--muted: 230 20% 15%;
+		--muted-foreground: 215 20% 65%;
+	}
 
-  body {
-    background-color: hsl(var(--background));
-    color: hsl(var(--foreground));
-    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  }
+	body {
+		background-color: hsl(var(--background));
+		color: hsl(var(--foreground));
+		font-family:
+			"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+			"Helvetica Neue", Arial, sans-serif;
+	}
 
-  /* 自定义滚动条样式 */
-  .custom-scrollbar::-webkit-scrollbar {
-    height: 8px;
-    width: 8px;
-  }
+	/* 自定义滚动条样式 */
+	.custom-scrollbar::-webkit-scrollbar {
+		height: 8px;
+		width: 8px;
+	}
 
-  .custom-scrollbar::-webkit-scrollbar-track {
-    background: #0f1729;
-  }
+	.custom-scrollbar::-webkit-scrollbar-track {
+		background: #0f1729;
+	}
 
-  .custom-scrollbar::-webkit-scrollbar-thumb {
-    background: #06b6d4;
-    border-radius: 4px;
-  }
+	.custom-scrollbar::-webkit-scrollbar-thumb {
+		background: #06b6d4;
+		border-radius: 4px;
+	}
 
-  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
-    background: #22d3ee;
-  }
+	.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+		background: #22d3ee;
+	}
 }
 
 .glass-panel {
-  background: rgba(255, 255, 255, 0.03);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.05);
+	background: rgba(255, 255, 255, 0.03);
+	backdrop-filter: blur(10px);
+	-webkit-backdrop-filter: blur(10px);
+	border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
 .glow-text {
-  text-shadow: 0 0 20px rgba(0, 240, 255, 0.5);
+	text-shadow: 0 0 20px rgba(0, 240, 255, 0.5);
 }
 
 @keyframes marquee {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
+	from {
+		transform: translateX(0);
+	}
+	to {
+		transform: translateX(-50%);
+	}
 }
 
 .marquee-track {
-  animation: marquee 40s linear infinite;
+	animation: marquee 40s linear infinite;
 }
 
 .marquee-track:hover {
-  animation-play-state: paused;
+	animation-play-state: paused;
+}
+
+.grid-bg {
+	background-image:
+		linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+		linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+	background-size: 32px 32px;
+}
+
+.dot-bg {
+	background-image: radial-gradient(
+		rgba(255, 255, 255, 0.03) 1.2px,
+		transparent 1.2px
+	);
+	background-size: 16px 16px;
+}
+
+.neon-border-cyan {
+	box-shadow: 0 0 15px rgba(6, 182, 212, 0.15);
+	border-color: rgba(6, 182, 212, 0.3);
+}
+
+.neon-border-cyan:hover {
+	box-shadow: 0 0 25px rgba(6, 182, 212, 0.35);
+	border-color: rgba(6, 182, 212, 0.6);
+}
+
+.neon-border-indigo {
+	box-shadow: 0 0 15px rgba(99, 102, 241, 0.15);
+	border-color: rgba(99, 102, 241, 0.3);
+}
+
+.neon-border-indigo:hover {
+	box-shadow: 0 0 25px rgba(99, 102, 241, 0.35);
+	border-color: rgba(99, 102, 241, 0.6);
 }

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rg -in \"brave\" ~/.qoder-cn/settings.json || echo \"no brave entry in user settings\")",
+      "Read(//Users/tony/.qoder-cn/**)"
+    ]
+  }
+}
